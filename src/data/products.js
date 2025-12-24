@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: "1",
+    title: "Café en grano",
+    category: "cafe",
+    price: 8500,
+    description: "Café tostado medio, 500g.",
+    img: "https://via.placeholder.com/300x200?text=Cafe+en+grano",
+    stock: 12,
+  },
+  {
+    id: "2",
+    title: "Café molido",
+    category: "cafe",
+    price: 7900,
+    description: "Ideal para filtro, 500g.",
+    img: "https://via.placeholder.com/300x200?text=Cafe+molido",
+    stock: 9,
+  },
+  {
+    id: "3",
+    title: "Taza cerámica",
+    category: "accesorios",
+    price: 4200,
+    description: "Taza grande 350ml.",
+    img: "https://via.placeholder.com/300x200?text=Taza",
+    stock: 20,
+  },
+  {
+    id: "4",
+    title: "Prensa francesa",
+    category: "accesorios",
+    price: 15500,
+    description: "Prensa 600ml.",
+    img: "https://via.placeholder.com/300x200?text=Prensa+Francesa",
+    stock: 5,
+  },
+];
